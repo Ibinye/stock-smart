@@ -1,0 +1,555 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* FULL PAGE BACKGROUND */
+.login-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 6%;
+
+    background:
+        linear-gradient(
+            rgba(0, 45, 25, 0.72),
+            rgba(0, 45, 25, 0.72)
+        ),
+        url("../images/shopping cart.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* LEFT CONTENT */
+.welcome-section {
+    width: 50%;
+    min-height: 0;
+    padding: 20px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: transparent;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand-icon {
+    font-size: 45px;
+}
+
+.brand h1 {
+    font-size: 34px;
+}
+
+.brand h1 span {
+    color: #70ed70;
+}
+
+.brand p {
+    margin-top: 5px;
+}
+
+.welcome-content {
+    margin: 40px 0;
+    max-width: 550px;
+}
+
+.welcome-content h2 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.welcome-content h2 span {
+    color: #70ed70;
+}
+
+.welcome-description {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.feature-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background: #079b51;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature p {
+    font-weight: bold;
+}
+
+.bottom-slogan {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.bottom-slogan span {
+    color: #70ed70;
+}
+
+/* RIGHT SIDE */
+.form-section {
+    width: 50%;
+    min-height: 0;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0;
+    background: transparent;
+}
+
+/* WHITE LOGIN CARD */
+.login-card {
+    width: 100%;
+    max-width: 490px;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+/* LOGO */
+.form-logo {
+    text-align: center;
+}
+
+.form-logo-icon {
+    font-size: 55px;
+    color: #079b51;
+}
+
+.form-logo h2 {
+    font-size: 35px;
+    color: #14251c;
+}
+
+.form-logo h2 span {
+    color: #079b51;
+}
+
+.form-logo p {
+    margin-top: 5px;
+    color: #58636e;
+}
+
+.form-divider {
+    width: 80%;
+    height: 2px;
+    background: #079b51;
+    margin: 20px auto;
+}
+
+/* WELCOME HEADING */
+.welcome-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.welcome-heading h2 {
+    font-size: 27px;
+    color: #14251c;
+    margin-bottom: 10px;
+}
+
+.welcome-heading h2 i {
+    color: #079b51;
+}
+
+.welcome-heading p {
+    color: #58636e;
+}
+
+/* INPUTS */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #172331;
+}
+
+.input-group input {
+    width: 100%;
+    height: 52px;
+    border: 1px solid #cbd2d8;
+    border-radius: 10px;
+    padding: 0 15px;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #079b51;
+}
+
+.password-box {
+    position: relative;
+}
+
+.password-box input {
+    padding-right: 45px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* LOGIN BUTTON */
+.login-button {
+    width: 100%;
+    height: 52px;
+    border: none;
+    border-radius: 10px;
+    background: #078b47;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background: #056d38;
+}
+
+/* SIGN UP */
+.or-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.or-divider span {
+    flex: 1;
+    height: 1px;
+    background: #ccc;
+}
+
+.or-divider p {
+    color: #555;
+}
+
+.signup-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 13px;
+    background: #effaf2;
+    border: 1px solid #079b51;
+    border-radius: 10px;
+    color: #172331;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.signup-link strong {
+    color: #078b47;
+}
+
+.forgot-link {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #078b47;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-card footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 12px;
+    color: #666;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 900px) {
+    .login-container {
+        flex-direction: column;
+        gap: 30px;
+        padding: 35px 20px;
+    }
+
+    .welcome-section,
+    .form-section {
+        width: 100%;
+    }
+
+    .welcome-section {
+        min-height: 400px;
+    }
+
+    .form-section {
+        justify-content: center;
+    }
+
+    .login-card {
+        max-width: 550px;
+    }
+}
+
+@media (max-width: 500px) {
+    .welcome-content h2 {
+        font-size: 32px;
+    }
+
+    .login-card {
+        padding: 25px 18px;
+    }
+}
+/* STOCK SMART LOGIN PAGE ADJUSTMENTS */
+
+.login-container {
+    min-height: 100vh;
+    align-items: stretch;
+}
+
+.welcome-section {
+    width: 52%;
+    padding: 30px 5%;
+    background-position: center;
+    background-size: cover;
+}
+
+.form-section {
+    width: 48%;
+    padding: 20px;
+}
+
+.login-card {
+    max-width: 650px;
+    padding: 22px 32px;
+    border-radius: 20px;
+}
+
+.form-logo-icon {
+    font-size: 48px;
+}
+
+.form-logo h2 {
+    font-size: 34px;
+}
+
+.form-divider {
+    margin: 15px auto 18px;
+}
+
+.welcome-heading {
+    margin-bottom: 20px;
+}
+
+.welcome-heading h2 {
+    font-size: 27px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group input {
+    height: 48px;
+}
+
+.login-button {
+    height: 50px;
+}
+
+.or-divider {
+    margin: 14px 0;
+}
+
+.login-card footer {
+    margin-top: 15px;
+}
+
+@media (max-width: 950px) {
+    .welcome-section,
+    .form-section {
+        width: 100%;
+    }
+
+    .login-card {
+        max-width: 650px;
+    }
+}
+
+@media (max-width: 500px) {
+    .login-card {
+        padding: 22px 18px;
+    }
+}
+
+/* REGISTRATION PAGE */
+
+.login-card h1 {
+    color: #174d35;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.form-subtitle {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+.form-group input:focus {
+    border-color: #218653;
+    box-shadow: 0 0 4px rgba(33, 134, 83, 0.2);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    background: #218653;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.login-btn:hover {
+    background: #176b40;
+}
+
+.signup-text {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 14px;
+    color: #555;
+}
+
+.signup-text a {
+    color: #218653;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.signup-text a:hover {
+    text-decoration: underline;
+}
+
+.form-message {
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.form-message.error {
+    background: #ffe5e5;
+    color: #b42318;
+}
+
+
+/* LOGIN SUCCESS AND ERROR MESSAGES */
+
+.form-message {
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.form-message.error {
+    background: #ffe5e5;
+    color: #b42318;
+}
+
+.form-message.success {
+    background: #e2f5e9;
+    color: #176b40;
+}
+
+.chart-container {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.chart-container h2 {
+    color: #176b3a;
+    margin-bottom: 20px;
+}
+
+.chart-area {
+    position: relative;
+    height: 350px;
+} 

@@ -1,0 +1,25 @@
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local database backups
+*.sql
+*.sql.gz
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+
+# Dependencies
+vendor/
+node_modules/
